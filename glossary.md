@@ -1,0 +1,61 @@
+# Glossary — TOGAF 10 Foundation Terms
+
+Alphabetical. Use this as your final memorization pass. Each entry links back (by folder) to where it's
+taught in depth.
+
+- **ABB (Architecture Building Block)** — logical, technology-agnostic capability specification. `09-building-blocks/`
+- **ADM (Architecture Development Method)** — the core, iterative process for developing/managing enterprise architecture. `02-introduction-to-adm/`
+- **Application Architecture** — blueprint for application systems, their interactions, and relationship to business processes. `04-adm-phases/05-phase-c-application-architecture.md`
+- **Architecture** — (1) a formal description/detailed plan of a system, or (2) the structure of components, relationships, and governing principles. `01-basic-concepts/`
+- **Architecture Board** — governance body approving architecture decisions and exceptions. `07-architecture-governance/`
+- **Architecture Capability** — the organizational ability (roles, skills, governance, maturity) to perform EA on an ongoing basis. `14-architecture-capability-framework/`
+- **Architecture Contract** — formal agreement binding an implementation team/vendor to the approved architecture. `04-adm-phases/09-phase-g-implementation-governance.md`
+- **Architecture Continuum** — see Enterprise Continuum.
+- **Architecture Definition Document** — master deliverable consolidating Business/Data/Application/Technology content, built across Phases B–D. `10-adm-deliverables/`
+- **Architecture Framework** — structured methods/tools/templates for developing architectures; TOGAF is one, meant to be tailored. `01-basic-concepts/`
+- **Architecture Landscape** — repository component: Strategic, Segment, and Capability level views of current building blocks. `12-architecture-repository/`
+- **Architecture Principle** — general rule/guideline with four parts: Name, Statement, Rationale, Implications. `04-adm-phases/01-preliminary-phase.md`
+- **Architecture Repository** — the organizational store for architecture outputs, with six components. `12-architecture-repository/`
+- **Architecture Requirements Specification** — formally agreed set of architecture requirements. `10-adm-deliverables/`
+- **Architecture Roadmap** — lists work packages/projects over time to close gaps; drafted in E, finalized in F. `04-adm-phases/07-phase-e-opportunities-and-solutions.md`
+- **Architecture Vision** — high-level, approved description of baseline/target across all domains; Phase A output. `04-adm-phases/02-phase-a-architecture-vision.md`
+- **Artifact** — a granular architectural work product (catalog, matrix, diagram) describing one aspect of the architecture. `10-adm-deliverables/`
+- **Boundaryless Information Flow** — design goal of open, secure, technology-independent information flow across boundaries. `03-key-concepts/`
+- **Building Block** — a reusable package of functionality with defined boundary/interfaces. `09-building-blocks/`
+- **Business Architecture** — org structure, business functions/services, processes, and value streams. `04-adm-phases/03-phase-b-business-architecture.md`
+- **Business Scenario** — technique for eliciting business requirements: process, environment, outcome, actors. `05-guidelines-and-techniques/`
+- **Capability** — a business-outcome-oriented, implementation-agnostic ability combining people/process/technology. `03-key-concepts/`
+- **Capability-Based Planning** — planning technique focused on delivering strategic capabilities incrementally. `03-key-concepts/`
+- **Common Systems Architecture** — Enterprise Continuum classification: architectures common across industries. `11-enterprise-continuum/`
+- **Compliance Assessment / Architecture Compliance Review** — formal check that a solution conforms to the approved architecture. `04-adm-phases/09-phase-g-implementation-governance.md`
+- **Concern** — a key interest strongly influencing a stakeholder's judgment of the architecture. `08-views-viewpoints-stakeholders/`
+- **Content Metamodel** — the specific entity types and relationships underlying architecture content. `13-content-framework-metamodel/`
+- **Data Architecture** — structure of logical/physical data assets and data management resources. `04-adm-phases/04-phase-c-data-architecture.md`
+- **Deliverable** — a formally reviewed, agreed, and signed-off work product. `10-adm-deliverables/`
+- **Dispensation** — a formally approved, time-bound exception to a compliance requirement. `07-architecture-governance/`
+- **Enterprise** — any collection of organizations with common goals. `01-basic-concepts/`
+- **Enterprise Architecture (EA)** — holistic discipline spanning Business, Data, Application, Technology domains. `01-basic-concepts/`
+- **Enterprise Continuum** — model classifying architecture/solution assets from generic (Foundation) to specific (Organization-Specific). `11-enterprise-continuum/`
+- **Foundation Architecture** — Enterprise Continuum's most generic classification. `11-enterprise-continuum/`
+- **Gap Analysis** — comparing baseline vs. target to identify what must change, be added, or be retired. `05-guidelines-and-techniques/`
+- **Governance Log** — repository component recording governance decisions, compliance assessments, dispensations. `12-architecture-repository/`
+- **Implementation and Migration Plan** — the finalized, detailed, sequenced plan for realizing the target architecture (Phase F). `04-adm-phases/08-phase-f-migration-planning.md`
+- **Industry Architecture** — Enterprise Continuum classification specific to a particular industry. `11-enterprise-continuum/`
+- **Iteration** — repeating the ADM cycle, or parts of it, rather than a single linear pass. `02-introduction-to-adm/`
+- **Organization-Specific Architecture** — Enterprise Continuum's most specific classification, tailored to one organization. `11-enterprise-continuum/`
+- **Preliminary Phase** — establishes architecture capability, principles, and governance before Phase A. `04-adm-phases/01-preliminary-phase.md`
+- **Request for Architecture Work** — formal document triggering the start of Phase A. `04-adm-phases/02-phase-a-architecture-vision.md`
+- **Requirements Management** — continuous, centered ADM process identifying/storing/feeding requirements to/from every phase. `04-adm-phases/11-requirements-management.md`
+- **SBB (Solution Building Block)** — physical, specific product/technology realizing one or more ABBs. `09-building-blocks/`
+- **Segmented/Federated Architecture** — running the ADM at a business-segment level under overarching enterprise governance. `06-adapting-the-adm/`
+- **Solutions Continuum** — parallel classification of solution assets, mirroring the Enterprise Continuum. `11-enterprise-continuum/`
+- **Stakeholder** — an individual, team, or organization with interests/concerns in the architecture outcome. `08-views-viewpoints-stakeholders/`
+- **Stakeholder Management** — technique for identifying, classifying, and engaging stakeholders based on their concerns. `05-guidelines-and-techniques/`
+- **Standards Information Base (SIB)** — repository component holding standards the organization must comply with. `12-architecture-repository/`
+- **Statement of Architecture Work** — Phase A output defining scope, approach, roles, and plan; the engagement "charter." `04-adm-phases/02-phase-a-architecture-vision.md`
+- **Tailoring** — adapting TOGAF's generic method/content to an organization's specific needs. `04-adm-phases/01-preliminary-phase.md`, `06-adapting-the-adm/`
+- **Technology Architecture** — logical software/hardware capabilities: platforms, infrastructure, networks, middleware, standards. `04-adm-phases/06-phase-d-technology-architecture.md`
+- **Transition Architecture** — an intermediate architecture state between baseline and target, used to phase large change. `04-adm-phases/07-phase-e-opportunities-and-solutions.md`
+- **Value Stream** — an end-to-end sequence of activities that delivers a specific result to a stakeholder. `04-adm-phases/03-phase-b-business-architecture.md`
+- **View** — the specific representation of an architecture, built from a viewpoint, addressing a stakeholder's concerns. `08-views-viewpoints-stakeholders/`
+- **Viewpoint** — the generic template/specification for a kind of view. `08-views-viewpoints-stakeholders/`
