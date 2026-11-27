@@ -1,7 +1,7 @@
-# TOGAF 10 — Part 1 (Foundation) Study Repository
+# TOGAF 10 — Part 1 (Foundation) & Part 2 (Practitioner) Study Repository
 
 A self-contained Markdown study repo for the TOGAF Enterprise Architecture exam, **Part 1 (Foundation
-level)**, based on the **TOGAF Standard, 10th Edition**. Every concept is taught twice: once in the
+level)** and **Part 2 (Practitioner / Certified level)**, based on the **TOGAF Standard, 10th Edition**. Every concept is taught twice: once in the
 standard's own terms, and once applied to a single running example — **Cornerstone CAT**, a fictional
 Caterpillar heavy-equipment dealership — so abstract terminology becomes concrete and memorable.
 
@@ -17,6 +17,10 @@ Caterpillar heavy-equipment dealership — so abstract terminology becomes concr
    don't skip them, TOGAF exam questions are heavily about precise definitions and phase sequencing.
 5. Finish with [`glossary.md`](glossary.md) as a final memorization pass, then take both mock exams in
    [`practice-exams/`](practice-exams/) under timed, closed-book conditions.
+6. **After you pass Part 1**, move on to the Part 2 track in [`part-2-certified/`](part-2-certified/):
+   read the [exam overview](part-2-certified/00-exam-overview.md) and the
+   [scenario technique guide](part-2-certified/01-scenario-technique.md), then take the two scenario-based
+   mock exams (90 minutes each, open book, gradient scoring).
 
 ## Structure
 
@@ -38,10 +42,15 @@ Caterpillar heavy-equipment dealership — so abstract terminology becomes concr
 | `12-architecture-repository/` | Repository structure and its relation to the Enterprise Continuum |
 | `13-content-framework-metamodel/` | Core/extension content metamodel entities and relationships |
 | `14-architecture-capability-framework/` | Standing up and governing the EA function itself |
-| `practice-exams/` | Two full-length, syllabus-spanning mock exams |
+| `practice-exams/` | Two full-length, syllabus-spanning Part 1 mock exams |
+| `part-2-certified/` | Part 2 track: exam overview, scenario technique, two 8-scenario gradient-scored mock exams |
 | `glossary.md` | Every term/acronym the Foundation exam expects you to know |
 
 ## Exam target
 
 TOGAF 10 Foundation (Part 1): 40 multiple-choice questions, 60 minutes, closed book, pass mark **55%**
 (22/40). Part 1 must be passed before Part 2 (Certified level) can be attempted.
+
+TOGAF 10 Practitioner (Part 2): 8 complex scenario questions with gradient scoring (5/3/1/0 points),
+90 minutes, open book, pass mark **60%** (24/40). See
+[`part-2-certified/00-exam-overview.md`](part-2-certified/00-exam-overview.md).

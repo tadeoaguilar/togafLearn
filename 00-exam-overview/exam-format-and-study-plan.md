@@ -66,3 +66,9 @@ The Open Group's official Part 1 syllabus has 14 learning units. This repo's num
   Architectures → Organization-Specific Architectures (general/reusable → specific).
 - The Requirements Management phase sits in the **center** of the ADM cycle and is active throughout —
   not a phase you pass through once.
+
+## After Part 1: the Part 2 track
+
+Once you pass Part 1, continue with [`../part-2-certified/00-exam-overview.md`](../part-2-certified/00-exam-overview.md).
+Part 2 uses 8 scenario questions with gradient scoring, is open book, and builds directly on the topic
+files in this repo.
